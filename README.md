@@ -20,6 +20,4 @@
     <div class="video">
         <video src="sample3.mp4" controls loop></video>
     </div>
-    <p>📌 Replace sample1.mp4, sample2.mp4, sample3.mp4 with your own videos.</p>
-</div>
-<p style="text-align:center; margin-top:100px;">⚠️ Please <a href="?page=login">login</a> first.</p>
+
